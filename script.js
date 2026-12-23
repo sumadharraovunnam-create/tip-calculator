@@ -16,8 +16,11 @@ document.getElementById("calc").addEventListener("click",function(){
   const people=document.getElementById("people").value
   if (bill === "" || percent === "" || people === "") {
   document.getElementById("result").textContent = "Please fill in all three boxes"
-  return
-}
+  return}
+  if (people<="0"){
+    document.getElementById("result").textContent = "Add atleast one person"
+    return
+  }
   const each =perPerson(bill,percent,people)
   document.getElementById("result").textContent ="Each person pays $"+ each
 })
