@@ -10,6 +10,10 @@ function perPerson(bill, percent, people) {
   return total(bill, percent) / people
 }
 
-console.log("Tip:", tip(120, 20))
-console.log("Total:", total(120, 20))
-console.log("Each person pays:", perPerson(120, 20, 3))
+document.getElementById("calc").addEventListener("click",function(){
+  const bill=document.getElementById("bill").value 
+  const percent=document.getElementById("percent").value
+  const people=document.getElementById("people").value
+  const each =perPerson(bill,percent,people)
+  document.getElementById("result").textContent ="Each person pays $"+ each
+})
