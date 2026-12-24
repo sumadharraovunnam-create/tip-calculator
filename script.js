@@ -17,7 +17,7 @@ document.getElementById("calc").addEventListener("click",function(){
   if (bill === "" || percent === "" || people === "") {
   document.getElementById("result").textContent = "Please fill in all three boxes"
   return}
-  if (people<="0"){
+  if (people<=0){
     document.getElementById("result").textContent = "Add atleast one person"
     return
   }
